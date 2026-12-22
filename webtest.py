@@ -96,7 +96,7 @@ class vi():
                                 y=pts[j][1]
                                 vi.position(h,w,x,y,j)
                                
-                               area+=22/7*rad[j]**2
+                                area+=22/7*rad[j]**2
                                
                             percentage=area/(h*w)*100
                             print('Percentage area occupied by balls = ',percentage,'%')

@@ -33,5 +33,3 @@ flask --app webtest run
 ```
 
 Then open http://127.0.0.1:5000.
-
-Line 99 of `webtest.py` is indented one space too few, so add a space there first or Python will not start it.
