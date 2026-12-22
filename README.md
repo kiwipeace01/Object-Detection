@@ -32,3 +32,7 @@ flask --app webtest run
 ```
 
 Then open http://127.0.0.1:5000.
+
+## Related paper
+
+In 2021 I co-wrote [Comparative analysis of deep learning image detection algorithms](https://link.springer.com/article/10.1186/s40537-021-00434-w) in the Journal of Big Data. It compares SSD, Faster R-CNN and YOLOv3, three ways to find objects in pictures. This project is older and does not use deep learning.
