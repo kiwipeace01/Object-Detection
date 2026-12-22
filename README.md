@@ -17,10 +17,10 @@ For every frame, `webtest.py`:
 | file | what it is |
 |---|---|
 | `webtest.py` | the final version |
-| `index1.html` | the web page for the video |
-| `contour.py` | a trial of the outline method |
-| `final.py`, `video.py` | earlier versions that look for circles directly, with a Hough transform |
-| `test3.py` | the first test, on a single photo |
+| `templates/index1.html` | the web page for the video |
+| `earlier/contour.py` | a trial of the outline method |
+| `earlier/final.py`, `earlier/video.py` | earlier versions that look for circles directly, with a Hough transform |
+| `earlier/test3.py` | the first test, on a single photo |
 
 ## Run it
 
@@ -28,7 +28,6 @@ Needs Python 3, a camera, and a device on the serial port `/dev/ttyACM0`.
 
 ```bash
 pip install opencv-python numpy imutils flask pyserial
-mkdir templates && mv index1.html templates/
 flask --app webtest run
 ```
 
